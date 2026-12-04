@@ -1,0 +1,11 @@
+contact_id,name,email,phone,company,source,created,consent
+C001,Anna O'Brien,anna.obrien@northfield.example,07700 900123,Northfield Ltd,webinar,2026-01-12,yes
+C002,Anna OBrien,Anna.OBrien+events@northfield.example,,Northfield Limited,newsletter,2026-02-03,yes
+C003,A. O'Brien,,+44 7700 900123,Northfield,sales_call,2026-02-20,
+C004,Ben Carter,ben@harbourclinic.example,020 7946 0018,Harbour Clinic,webinar,2026-01-15,yes
+C005,Benjamin Carter,b.carter@harbourclinic.example,+44 20 7946 0018,Harbour Clinic,referral,2026-03-01,no
+C006,Chloe Mensah,chloe@lakesidegp.example,,Lakeside GP,newsletter,2026-01-20,yes
+C007,Chloe Mensa,chloe.m@lakesidegp.example,,Lakeside GP Ltd,webinar,2026-02-11,
+C008,Daniel Reid,daniel@reidandco.example,07700 900456,Reid and Co,sales_call,2026-02-02,yes
+C009,Dan Reid,dan@otherfirm.example,07700 900789,Other Firm,webinar,2026-02-09,yes
+C010,Ella Shah,ella@brightpath.example,,Brightpath,newsletter,2026-03-05,
